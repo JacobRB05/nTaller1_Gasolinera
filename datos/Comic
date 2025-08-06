@@ -1,0 +1,13 @@
+tipo:Allinol:2000:70.0
+tipo:Hidrogeno:20000:10000.0
+tipo:Octan:10000:100.0
+tipo:Gas gas gas:3000000:20.0
+surtidor:Paco:Allinol:0.0:Hidrogeno:0.0:Octan:0.0:Gas gas gas:0.0
+surtidor:Hugo:Allinol:0.0:Hidrogeno:0.0:Octan:0.0:Gas gas gas:0.0
+surtidor:Tio Rico:Allinol:0.0:Hidrogeno:0.0:Octan:0.0:Gas gas gas:0.0
+surtidor:Tio Rico:Allinol:0.0:Hidrogeno:0.0:Octan:0.0:Gas gas gas:0.0
+empleado:Hugo:0
+empleado:Luis:0
+empleado:Paco:0
+empleado:Tio Rico:0
+empleado:Rosita:0
